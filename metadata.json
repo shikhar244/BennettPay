@@ -1,0 +1,8 @@
+{
+  "name": "BennettPay",
+  "description": "Your University. Your Payments. One Dashboard. Student Financial Management Portal for Bennett University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
